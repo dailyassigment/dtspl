@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Daily Assignment & TA Bill System</title>
-    <!-- Tab e ekta choto logo (Favicon) laganor jonno (Optional) -->
+    <!-- Tab e ekta choto logo (Favicon) laganor jonno -->
     <link rel="icon" href="https://lh3.googleusercontent.com/d/17kjYIHLbueSAakq31InqM9vrNcopgIuq" type="image/x-icon">
     <style>
         /* Body r HTML ke full screen korar jonno */
@@ -15,6 +15,16 @@
             overflow: hidden; /* Baire kono scrollbar asbe na */
             background-color: #007bb5; /* Pishoner background color */
         }
+        
+        /* NEW: Google-er faka jayga katar jonnyo iframe-er container */
+        .iframe-container {
+            position: absolute;
+            top: -45px; /* Ei negative value-ta iframe ke opore thele google-er gap lukiye debe */
+            left: 0;
+            width: 100%;
+            height: calc(100% + 45px); /* Niche jate kete na jay tar jonnyo height balance kora holo */
+        }
+        
         /* Iframe ke full screen e set korar jonno */
         iframe {
             width: 100%;
@@ -26,8 +36,11 @@
 </head>
 <body>
 
-    <!-- Apnar Google Apps Script er Link Ekhane Dewa Kora Holo -->
-    <iframe src="https://script.google.com/macros/s/AKfycbwzb67wVCKNASLZhZpXzzgAvh1pFIlRTiHvhmuvgBxTmH-WMJ_jK3nUEWICrDTDSewA/exec" allowfullscreen></iframe>
+    <!-- Container er bhetor Iframe kora holo -->
+    <div class="iframe-container">
+        <!-- Apnar Google Apps Script er Link -->
+        <iframe src="https://script.google.com/macros/s/AKfycbwzb67wVCKNASLZhZpXzzgAvh1pFIlRTiHvhmuvgBxTmH-WMJ_jK3nUEWICrDTDSewA/exec" allowfullscreen></iframe>
+    </div>
 
 </body>
 </html>
